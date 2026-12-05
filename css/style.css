@@ -434,3 +434,94 @@ dialog button {
   outline: 3px solid #799c35;
   outline-offset: -3px;
 }
+#work .grid {
+  align-items: start;
+}
+
+.project-details {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.project-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ink);
+  transition: color .2s;
+}
+
+/* Remove default browser dropdown marker */
+.project-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-details summary::marker {
+  content: "";
+}
+
+/* Custom dropdown arrow */
+.project-details summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform .3s ease;
+  margin-right: 4px;
+}
+
+/* Hover effect */
+.project-details summary:hover {
+  color: #65802e;
+}
+
+/* Keyboard accessibility */
+.project-details summary:focus-visible {
+  outline: 3px solid #799c35;
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+
+/* Rotate arrow when expanded */
+.project-details[open] summary::after {
+  transform: rotate(225deg);
+}
+
+/* Expanded description */
+.project-details p {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* Description entrance animation */
+.project-details[open] p {
+  animation: descriptionReveal .3s ease;
+}
+
+@keyframes descriptionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dark mode hover */
+.dark .project-details summary:hover {
+  color: var(--accent);
+}
