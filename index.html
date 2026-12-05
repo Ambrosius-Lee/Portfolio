@@ -1,5 +1,254 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Ambrosius Lee | Portfolio</title><style>*{box-sizing:border-box} :root{color-scheme:light;--bg:#f5f4ef;--ink:#202521;--muted:#555e56;--line:#d9ddd3;--accent:#d7f77b;--panel:#fff} html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #64862b;outline-offset:5px}main,footer{max-width:1240px;margin:auto;padding:0 48px}nav{position:sticky;top:12px;z-index:10;max-width:1144px;margin:12px auto 0;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px}nav strong{letter-spacing:-.04em}nav div{display:flex;align-items:center;gap:22px}nav a{font-size:14px;font-weight:600}nav a:hover,nav a.active{color:#65802e}header{min-height:76vh;display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding:75px 0 90px;border-bottom:1px solid var(--line)}h1{font-size:clamp(48px,7.4vw,108px);line-height:.94;letter-spacing:-.085em;margin:24px 0 28px;font-weight:750}h2{font-size:clamp(38px,5.5vw,76px);line-height:1.05;letter-spacing:-.065em;margin:12px 0 32px}h3{font-size:28px;letter-spacing:-.04em;line-height:1.15;margin:12px 0}.eyebrow{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.lead{max-width:580px;font-size:clamp(18px,2vw,23px);color:var(--muted)}.portrait-wrap{position:relative;padding:22px;background:var(--accent);border-radius:32px;transform:rotate(3deg);max-width:380px;justify-self:center;width:100%}.portrait{display:block;width:100%;height:390px;object-fit:cover;object-position:center;border-radius:20px;filter:saturate(.85)}.portrait-wrap:after{content:'✳';position:absolute;right:-20px;top:-30px;font-size:72px;line-height:1;color:var(--ink)}.portrait-caption{display:flex;justify-content:space-between;font:600 12px ui-monospace,monospace;padding:16px 0 0;color:#202521}.button{display:inline-flex;align-items:center;gap:24px;background:var(--ink);color:var(--bg);padding:15px 23px;border-radius:100px;font-weight:650;transition:transform .2s,background .2s}.button:hover{transform:translateY(-3px);background:#526b2d;color:white}.button:after{content:'↗'}section{padding:88px 0;border-bottom:1px solid var(--line)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.project{background:var(--panel);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .3s,box-shadow .3s}.project:hover{transform:translateY(-5px);box-shadow:0 18px 45px #00000012}.visual{height:clamp(240px,32vw,390px);background:#dfe5d9;display:flex;align-items:center;justify-content:center;padding:28px;overflow:hidden;cursor:zoom-in;border:0;width:100%}.project:nth-child(2) .visual{background:#e8dfd4}.visual img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .4s;filter:drop-shadow(0 12px 14px #0002)}.visual:hover img{transform:scale(1.045)}.copy{padding:26px 30px 32px}.copy p{color:var(--muted);margin-bottom:0}.project-index{float:right;font:12px ui-monospace,monospace;color:var(--muted)}#about{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}#about p{font-size:clamp(19px,2.3vw,27px);line-height:1.55;letter-spacing:-.025em;margin:12px 0}#skills .grid>div{padding:30px;background:var(--panel);border:1px solid var(--line);border-radius:24px}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.tags span{border:1px solid var(--line);padding:9px 15px;border-radius:30px;transition:background .2s,color .2s}.tags span:hover{background:var(--accent);color:#202521}#contact{margin:72px 0 0;background:var(--accent);color:#202521;border-radius:32px;padding:60px;border:0}#contact h2{max-width:800px}#contact .button{background:#202521;color:white}footer{display:flex;justify-content:space-between;gap:16px;padding:32px 48px;color:var(--muted);font-size:13px}.theme{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:50%;width:36px;height:36px}.dark{color-scheme:dark;--bg:#171b19;--ink:#f0f2e9;--muted:#b2bdb0;--line:#38423b;--panel:#222925}.dark .portrait-wrap:after{color:var(--accent)}.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}dialog{max-width:92vw;max-height:92vh;border:0;border-radius:20px;background:var(--panel);color:var(--ink);padding:16px}dialog::backdrop{background:#000b}dialog img{display:block;max-width:85vw;max-height:75vh;object-fit:contain;margin:auto}dialog button{display:block;margin:0 0 12px auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:30px;padding:5px 15px}@media(max-width:800px){main,footer{padding-left:22px;padding-right:22px}nav{margin:8px 12px;top:8px}nav div{gap:12px}header{grid-template-columns:1fr;gap:35px;padding:60px 0;min-height:auto}.portrait-wrap{justify-self:start;max-width:280px}.portrait{height:310px}section{padding:60px 0}#about{grid-template-columns:1fr;gap:0}#contact{padding:32px;margin-top:40px}.grid{grid-template-columns:1fr}}@media(max-width:430px){nav{flex-wrap:wrap}nav div{width:100%;justify-content:space-between}nav a{font-size:13px}h1{font-size:52px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 12px}.filters button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 16px;font:inherit;cursor:pointer}.filters button[aria-pressed=true]{background:var(--accent);color:#202521;border-color:var(--accent)}.project[hidden]{display:none}.prototype{display:inline-block;margin-top:18px;font-weight:650;text-decoration:underline}#project-count{color:var(--muted);font-size:14px}.visual:focus-visible,.filters button:focus-visible{outline:3px solid #799c35;outline-offset:-3px}</style></head><body><nav><strong>AL / Portfolio</strong><div><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button aria-label="Toggle dark mode" aria-pressed="false" class="theme" type="button">◐</button></div></nav><main><header><div class="intro-copy"><div class="eyebrow">Singapore Polytechnic · Information Technology</div><h1>Ambrosius Lee<br/>Hong Yi.</h1><p class="lead">Aspiring UI/UX designer and web developer interested in creating intuitive, functional and meaningful digital experiences.</p><a class="button" href="#work">Explore my work</a></div><div class="portrait-wrap"><img alt="Ambrosius Lee Hong Yi portrait" class="portrait" height="624" src="assets/portrait.webp" width="351"/><div class="portrait-caption">AL / 01 · PORTFOLIO</div></div></header><section id="work"><div class="eyebrow">Academic projects / design collection</div><h2>Selected work</h2><p class="lead">Explore my interface designs, interactive concepts and visual compositions. Select an artwork to view it in detail.</p><div aria-label="Filter projects" class="filters"><button aria-pressed="true" data-filter="all" type="button">All work</button><button aria-pressed="false" data-filter="UI" type="button">User Interface Design</button><button aria-pressed="false" data-filter="DEUI" type="button">Design for User Interaction</button><button aria-pressed="false" data-filter="DVDE" type="button">Digital Visual Design</button></div><p aria-live="polite" id="project-count"></p><div class="grid"><article class="project" data-category="UI"><button aria-label="Enlarge VENTURE — App Icon Design" class="visual" type="button"><img alt="VENTURE — App Icon Design" loading="lazy" src="assets/project-01.webp"/></button><div class="copy"><span class="project-index">01 /</span><div class="eyebrow">User Interface Design · Illustrator</div><h3>VENTURE — App Icon Design</h3><p>Compass-inspired icon presented at two sizes.</p></div></article><article class="project" data-category="UI"><button aria-label="Enlarge VENTURE — Mobile App Interface" class="visual" type="button"><img alt="VENTURE — Mobile App Interface" loading="lazy" src="assets/project-02.webp"/></button><div class="copy"><span class="project-index">02 /</span><div class="eyebrow">User Interface Design · Illustrator</div><h3>VENTURE — Mobile App Interface</h3><p>Splash, login and home screens for an adventure discovery app.</p></div></article><article class="project" data-category="DEUI"><button aria-label="Enlarge Mind Scholar — Study App" class="visual" type="button"><img alt="Mind Scholar — Study App" loading="lazy" src="assets/project-03.webp"/></button><div class="copy"><span class="project-index">03 /</span><div class="eyebrow">Design for User Interaction · Figma</div><h3>Mind Scholar — Study App</h3><p>Study dashboard concept with progress, streaks and study tools.</p><a class="prototype" href="https://www.figma.com/proto/Dx11TmV0gj4JsouC4eI3DF/CA2-Project?node-id=416-11348&amp;p=f&amp;t=KRhNqlFxX0LWxrwE-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=416%3A11348" rel="noopener noreferrer" target="_blank">Open supplied Figma prototype ↗</a></div></article><article class="project" data-category="DEUI"><button aria-label="Enlarge Studio Runaway — Landing Page" class="visual" type="button"><img alt="Studio Runaway — Landing Page" loading="lazy" src="assets/project-04.webp"/></button><div class="copy"><span class="project-index">04 /</span><div class="eyebrow">Design for User Interaction · Photoshop</div><h3>Studio Runaway — Landing Page</h3><p>Desktop portfolio landing page with an editorial visual style.</p></div></article><article class="project" data-category="DEUI"><button aria-label="Enlarge Studio Runaway — Journey &amp; Gallery" class="visual" type="button"><img alt="Studio Runaway — Journey &amp; Gallery" loading="lazy" src="assets/project-05.webp"/></button><div class="copy"><span class="project-index">05 /</span><div class="eyebrow">Design for User Interaction · Photoshop</div><h3>Studio Runaway — Journey &amp; Gallery</h3><p>Desktop journey timeline and project gallery.</p></div></article><article class="project" data-category="DEUI"><button aria-label="Enlarge Studio Runaway — Website Design" class="visual" type="button"><img alt="Studio Runaway — Website Design" loading="lazy" src="assets/project-06.webp"/></button><div class="copy"><span class="project-index">06 /</span><div class="eyebrow">Design for User Interaction · Photoshop</div><h3>Studio Runaway — Website Design</h3><p>Portfolio concept with photography, introduction and contact layout.</p></div></article><article class="project" data-category="DEUI"><button aria-label="Enlarge Studio Runaway — Mobile Portfolio" class="visual" type="button"><img alt="Studio Runaway — Mobile Portfolio" loading="lazy" src="assets/project-07.webp"/></button><div class="copy"><span class="project-index">07 /</span><div class="eyebrow">Design for User Interaction · Photoshop</div><h3>Studio Runaway — Mobile Portfolio</h3><p>Mobile layout exploring personal storytelling and visual hierarchy.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Old Chang Kee — Where Heritage Meets Modern Energy" class="visual" type="button"><img alt="Old Chang Kee — Where Heritage Meets Modern Energy" loading="lazy" src="assets/project-08.webp"/></button><div class="copy"><span class="project-index">08 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Old Chang Kee — Where Heritage Meets Modern Energy</h3><p>Promotional composition combining heritage food imagery and modern typography.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge High Tea at DMIT" class="visual" type="button"><img alt="High Tea at DMIT" loading="lazy" src="assets/project-09.webp"/></button><div class="copy"><span class="project-index">09 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>High Tea at DMIT</h3><p>Food-themed composition with playful imagery and a red palette.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Fly Your Way" class="visual" type="button"><img alt="Fly Your Way" loading="lazy" src="assets/project-10.webp"/></button><div class="copy"><span class="project-index">10 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Fly Your Way</h3><p>Butterfly-themed composition about making your own choices.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Samsung — Magical Moments" class="visual" type="button"><img alt="Samsung — Magical Moments" loading="lazy" src="assets/project-11.webp"/></button><div class="copy"><span class="project-index">11 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Samsung — Magical Moments</h3><p>Surreal product composition with magical visual elements.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Sip the Taste, Enjoy the Pop" class="visual" type="button"><img alt="Sip the Taste, Enjoy the Pop" loading="lazy" src="assets/project-12.webp"/></button><div class="copy"><span class="project-index">12 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Sip the Taste, Enjoy the Pop</h3><p>Beverage advertising composition with energetic red imagery.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Push Your Limits, Ignite Your Passion" class="visual" type="button"><img alt="Push Your Limits, Ignite Your Passion" loading="lazy" src="assets/project-13.webp"/></button><div class="copy"><span class="project-index">13 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Push Your Limits, Ignite Your Passion</h3><p>Cycling-themed motivational artwork.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Studio ART — Editorial Design" class="visual" type="button"><img alt="Studio ART — Editorial Design" loading="lazy" src="assets/project-14.webp"/></button><div class="copy"><span class="project-index">14 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Studio ART — Editorial Design</h3><p>Blue editorial composition combining portraiture and typography.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Travel the World — SIA Banner" class="visual" type="button"><img alt="Travel the World — SIA Banner" loading="lazy" src="assets/project-15.webp"/></button><div class="copy"><span class="project-index">15 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Travel the World — SIA Banner</h3><p>Travel banner concept with landmark imagery.</p></div></article><article class="project" data-category="DVDE"><button aria-label="Enlarge Wonders of the World" class="visual" type="button"><img alt="Wonders of the World" loading="lazy" src="assets/project-16.webp"/></button><div class="copy"><span class="project-index">16 /</span><div class="eyebrow">Digital Visual Design · Photoshop</div><h3>Wonders of the World</h3><p>Composite landscape featuring international landmarks.</p></div></article></div></section><section id="about"><h2>About me</h2><p>I am an Information Technology student at Singapore Polytechnic with an interest in UI/UX design and front-end and back-end web development. Through academic projects, I have developed my creative and technical skills using Figma and Adobe Photoshop. I enjoy exploring new ideas, solving problems and continuously improving my work.</p></section><section id="skills"><h2>Skills</h2><div class="grid"><div><h3>Technical</h3><div class="tags"><span>Figma</span><span>Adobe Photoshop</span><span>UI/UX design</span><span>Front-end development</span><span>Back-end development</span></div></div><div><h3>Interpersonal</h3><div class="tags"><span>Teamwork</span><span>Coordination</span><span>Research</span><span>Adaptability under pressure</span><span>Continuous learning</span></div></div></div></section><section id="contact"><h2>Let's connect</h2><p>Open to learning opportunities in UI/UX design and web development.</p><a class="button" href="https://www.linkedin.com/in/ambrosiuslee/">Connect on LinkedIn</a></section></main><footer>Ambrosius Lee Hong Yi · Portfolio<a href="#">Back to top ↑</a></footer><dialog aria-label="Project image preview"><button type="button">Close ×</button><img alt=""/></dialog><script>const theme=document.querySelector('.theme');function setTheme(dark){document.body.classList.toggle('dark',dark);theme.setAttribute('aria-pressed',String(dark));}try{setTheme(localStorage.getItem('portfolio-theme')==='dark')}catch{}theme.addEventListener('click',()=>{const dark=!document.body.classList.contains('dark');setTheme(dark);try{localStorage.setItem('portfolio-theme',dark?'dark':'light')}catch{}});const dialog=document.querySelector('dialog');document.querySelectorAll('.visual').forEach(b=>b.addEventListener('click',()=>{const img=b.querySelector('img');dialog.querySelector('img').src=img.src;dialog.querySelector('img').alt=img.alt;dialog.showModal()}));dialog.querySelector('button').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('main section').forEach(el=>{el.classList.add('reveal');observer.observe(el)});const navObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{rootMargin:'-15% 0px -55% 0px'});document.querySelectorAll('main section').forEach(el=>navObserver.observe(el));}
-const filters=document.querySelectorAll("[data-filter]"), projects=document.querySelectorAll("[data-category]");function filterWork(key){let count=0;projects.forEach(p=>{p.hidden=key!=="all"&&p.dataset.category!==key;if(!p.hidden)count++});filters.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===key)));document.querySelector("#project-count").textContent=count+" projects"}filters.forEach(b=>b.addEventListener("click",()=>filterWork(b.dataset.filter)));filterWork("all");</script></body></html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Ambrosius Lee | Portfolio</title>
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav><strong>AL / Portfolio</strong>
+        <div><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a
+                href="#contact">Contact</a>
+            <button aria-label="Toggle dark mode" aria-pressed="false" class="theme" type="button">◐</button>
+        </div>
+    </nav>
+    <main>
+        <header>
+            <div class="intro-copy">
+                <div class="eyebrow">Singapore Polytechnic · Information Technology</div>
+                <h1>Ambrosius Lee<br />Hong Yi.</h1>
+                <p class="lead">Aspiring UI/UX designer and web developer interested in creating intuitive, functional
+                    and meaningful digital experiences.</p><a class="button" href="#work">Explore my work</a>
+            </div>
+            <div class="portrait-wrap">
+                <img alt="Ambrosius Lee Hong Yi portrait" class="portrait" height="624" src="assets/portrait.webp"
+                    width="351" />
+                <div class="portrait-caption">AL / 01 · PORTFOLIO</div>
+            </div>
+        </header>
+        <section id="work">
+            <div class="eyebrow">Academic projects / design collection</div>
+            <h2>Selected work</h2>
+            <p class="lead">Explore my interface designs, interactive concepts and visual compositions. Select an
+                artwork to view it in detail.</p>
+            <div aria-label="Filter projects" class="filters">
+                <button aria-pressed="true" data-filter="all" type="button">All work</button>
+                <button aria-pressed="false" data-filter="UI" type="button">User Interface Design</button>
+                <button aria-pressed="false" data-filter="DEUI" type="button">Design for User Interaction</button>
+                <button aria-pressed="false" data-filter="DVDE" type="button">Digital Visual Design</button>
+            </div>
+            <p aria-live="polite" id="project-count">
+            </p>
+            <div class="grid">
+                <article class="project" data-category="UI">
+                    <button aria-label="Enlarge VENTURE — App Icon Design" class="visual" type="button">
+                        <img alt="VENTURE — App Icon Design" loading="lazy" src="assets/project-01.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">01 /</span>
+                        <div class="eyebrow">User Interface Design · Illustrator</div>
+                        <h3>VENTURE — App Icon Design</h3>
+                        <p>Compass-inspired icon presented at two sizes.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="UI">
+                    <button aria-label="Enlarge VENTURE — Mobile App Interface" class="visual" type="button">
+                        <img alt="VENTURE — Mobile App Interface" loading="lazy" src="assets/project-02.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">02 /</span>
+                        <div class="eyebrow">User Interface Design · Illustrator</div>
+                        <h3>VENTURE — Mobile App Interface</h3>
+                        <p>Splash, login and home screens for an adventure discovery app.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DEUI">
+                    <button aria-label="Enlarge Mind Scholar — Study App" class="visual" type="button">
+                        <img alt="Mind Scholar — Study App" loading="lazy" src="assets/project-03.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">03 /</span>
+                        <div class="eyebrow">Design for User Interaction · Figma</div>
+                        <h3>Mind Scholar — Study App</h3>
+                        <p>Study dashboard concept with progress, streaks and study tools.</p><a class="prototype"
+                            href="https://www.figma.com/proto/Dx11TmV0gj4JsouC4eI3DF/CA2-Project?node-id=416-11348&amp;p=f&amp;t=KRhNqlFxX0LWxrwE-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=416%3A11348"
+                            rel="noopener noreferrer" target="_blank">Open supplied Figma prototype ↗</a>
+                    </div>
+                </article>
+                <article class="project" data-category="DEUI">
+                    <button aria-label="Enlarge Studio Runaway — Landing Page" class="visual" type="button">
+                        <img alt="Studio Runaway — Landing Page" loading="lazy" src="assets/project-04.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">04 /</span>
+                        <div class="eyebrow">Design for User Interaction · Photoshop</div>
+                        <h3>Studio Runaway — Landing Page</h3>
+                        <p>Desktop portfolio landing page with an editorial visual style.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DEUI">
+                    <button aria-label="Enlarge Studio Runaway — Journey &amp; Gallery" class="visual" type="button">
+                        <img alt="Studio Runaway — Journey &amp; Gallery" loading="lazy" src="assets/project-05.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">05 /</span>
+                        <div class="eyebrow">Design for User Interaction · Photoshop</div>
+                        <h3>Studio Runaway — Journey &amp; Gallery</h3>
+                        <p>Desktop journey timeline and project gallery.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DEUI">
+                    <button aria-label="Enlarge Studio Runaway — Website Design" class="visual" type="button">
+                        <img alt="Studio Runaway — Website Design" loading="lazy" src="assets/project-06.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">06 /</span>
+                        <div class="eyebrow">Design for User Interaction · Photoshop</div>
+                        <h3>Studio Runaway — Website Design</h3>
+                        <p>Portfolio concept with photography, introduction and contact layout.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DEUI">
+                    <button aria-label="Enlarge Studio Runaway — Mobile Portfolio" class="visual" type="button">
+                        <img alt="Studio Runaway — Mobile Portfolio" loading="lazy" src="assets/project-07.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">07 /</span>
+                        <div class="eyebrow">Design for User Interaction · Photoshop</div>
+                        <h3>Studio Runaway — Mobile Portfolio</h3>
+                        <p>Mobile layout exploring personal storytelling and visual hierarchy.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Old Chang Kee — Where Heritage Meets Modern Energy" class="visual"
+                        type="button">
+                        <img alt="Old Chang Kee — Where Heritage Meets Modern Energy" loading="lazy"
+                            src="assets/project-08.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">08 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Old Chang Kee — Where Heritage Meets Modern Energy</h3>
+                        <p>Promotional composition combining heritage food imagery and modern typography.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge High Tea at DMIT" class="visual" type="button">
+                        <img alt="High Tea at DMIT" loading="lazy" src="assets/project-09.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">09 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>High Tea at DMIT</h3>
+                        <p>Food-themed composition with playful imagery and a red palette.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Fly Your Way" class="visual" type="button">
+                        <img alt="Fly Your Way" loading="lazy" src="assets/project-10.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">10 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Fly Your Way</h3>
+                        <p>Butterfly-themed composition about making your own choices.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Samsung — Magical Moments" class="visual" type="button">
+                        <img alt="Samsung — Magical Moments" loading="lazy" src="assets/project-11.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">11 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Samsung — Magical Moments</h3>
+                        <p>Surreal product composition with magical visual elements.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Sip the Taste, Enjoy the Pop" class="visual" type="button">
+                        <img alt="Sip the Taste, Enjoy the Pop" loading="lazy" src="assets/project-12.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">12 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Sip the Taste, Enjoy the Pop</h3>
+                        <p>Beverage advertising composition with energetic red imagery.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Push Your Limits, Ignite Your Passion" class="visual" type="button">
+                        <img alt="Push Your Limits, Ignite Your Passion" loading="lazy" src="assets/project-13.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">13 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Push Your Limits, Ignite Your Passion</h3>
+                        <p>Cycling-themed motivational artwork.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Studio ART — Editorial Design" class="visual" type="button">
+                        <img alt="Studio ART — Editorial Design" loading="lazy" src="assets/project-14.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">14 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Studio ART — Editorial Design</h3>
+                        <p>Blue editorial composition combining portraiture and typography.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Travel the World — SIA Banner" class="visual" type="button">
+                        <img alt="Travel the World — SIA Banner" loading="lazy" src="assets/project-15.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">15 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Travel the World — SIA Banner</h3>
+                        <p>Travel banner concept with landmark imagery.</p>
+                    </div>
+                </article>
+                <article class="project" data-category="DVDE">
+                    <button aria-label="Enlarge Wonders of the World" class="visual" type="button">
+                        <img alt="Wonders of the World" loading="lazy" src="assets/project-16.webp" />
+                    </button>
+                    <div class="copy"><span class="project-index">16 /</span>
+                        <div class="eyebrow">Digital Visual Design · Photoshop</div>
+                        <h3>Wonders of the World</h3>
+                        <p>Composite landscape featuring international landmarks.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About me</h2>
+            <p>I am an Information Technology student at Singapore Polytechnic with an interest in UI/UX design and
+                front-end and back-end web development. Through academic projects, I have developed my creative and
+                technical skills using Figma and Adobe Photoshop. I enjoy exploring new ideas, solving problems and
+                continuously improving my work.</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="grid">
+                <div>
+                    <h3>Technical</h3>
+                    <div class="tags"><span>Figma</span><span>Adobe Photoshop</span><span>UI/UX
+                            design</span><span>Front-end development</span><span>Back-end development</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Interpersonal</h3>
+                    <div class="tags">
+                        <span>Teamwork</span><span>Coordination</span><span>Research</span><span>Adaptability under
+                            pressure</span><span>Continuous learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Let's connect</h2>
+            <p>Open to learning opportunities in UI/UX design and web development.</p><a class="button"
+                href="https://www.linkedin.com/in/ambrosiuslee/">Connect on LinkedIn</a>
+        </section>
+    </main>
+    <footer>Ambrosius Lee Hong Yi · Portfolio<a href="#">Back to top ↑</a>
+    </footer>
+    <dialog aria-label="Project image preview">
+        <button type="button">Close ×</button>
+        <img alt="" />
+    </dialog>
+    <script src="js/script.js">
+    </script>
+</body>
+
+</html>
