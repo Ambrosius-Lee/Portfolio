@@ -45,16 +45,21 @@
             </div>
         </header>
         <section id="work">
-            <div class="eyebrow">Academic projects / design collection</div>
+            <div class="eyebrow">Academic projects / design &amp; development collection</div>
             <h2>Selected work</h2>
-            <p class="lead">Explore my interface designs, interactive concepts and visual compositions. Select an
-                artwork to view it in detail.</p>
+            <p class="lead">
+                Explore my collection of UI/UX designs, interactive concepts,
+                digital visual compositions and web development projects.
+                Select a project image to view it in detail or expand its
+                description to learn more.
+            </p>
             <div aria-label="Filter projects" class="filters">
                 <button aria-pressed="true" data-filter="all" type="button">All work</button>
                 <button aria-pressed="false" data-filter="UI" type="button">User Interface Design</button>
                 <button aria-pressed="false" data-filter="DEUI" type="button">Design for User Interaction</button>
                 <button aria-pressed="false" data-filter="DVDE" type="button">Digital Visual Design</button>
-                <button aria-pressed="false" data-filter="DEV" type="button">Software Development</button>
+                <button aria-pressed="false" data-filter="FED" type="button">Front-End Development</button>
+                <button aria-pressed="false" data-filter="BED" type="button">Back-End Development</button>
             </div>
             <p aria-live="polite" id="project-count">
             </p>
@@ -390,63 +395,60 @@
                         </details>
                     </div>
                 </article>
-                <article class="project" data-category="DEV">
-                    <button aria-label="Enlarge EcoCadet" class="visual" type="button">
-                        <img alt="EcoCadet web application" loading="lazy" src="assets/project-17.webp" />
+
+                <!-- Project 17: FED CA1 -->
+                <article class="project" data-category="FED">
+                    <button aria-label="Enlarge Sustainability Matters" class="visual" type="button">
+                        <img alt="Sustainability Matters website" loading="lazy" src="assets/project-17.png" />
                     </button>
 
                     <div class="copy">
                         <span class="project-index">17 /</span>
 
                         <div class="eyebrow">
-                            Back-End Development · CA1 &amp; CA2
+                            Front-End Development · CA1
                         </div>
 
-                        <h3>EcoCadet: Gamified Wellness Platform</h3>
+                        <h3>Sustainability Matters: Zero-Waste Website</h3>
 
                         <details class="project-details">
                             <summary>Project Description</summary>
 
                             <p>
-                                EcoCadet is a gamified web application designed
-                                to encourage sustainable and healthy habits
-                                through wellness challenges, reward points
-                                and virtual plant growth.
+                                Sustainability Matters is a multi-page educational
+                                website designed to raise awareness of environmental
+                                sustainability, zero-waste living and reducing
+                                single-use plastics in Singapore.
                             </p>
 
                             <p>
-                                In CA1, I developed a RESTful API using Node.js,
-                                Express.js and MySQL, implementing user management,
-                                challenge completion and plant progression systems
-                                through an MVC architecture.
+                                The website explores sustainable practices,
+                                environmental challenges and personal aspirations
+                                towards a more sustainable future through structured
+                                content, imagery and page navigation.
                             </p>
 
                             <p>
-                                In CA2, I extended the project into a full-stack
-                                application with interactive interfaces,
-                                authentication, user profiles and reward systems.
-                                This project strengthened my understanding of
-                                database management, API integration and
-                                web application security.
+                                This project established my foundation in front-end
+                                web development through HTML, CSS, website layout,
+                                visual hierarchy and structured content presentation.
                             </p>
                         </details>
 
                         <div class="project-tech">
-                            <span>Node.js</span>
-                            <span>Express.js</span>
-                            <span>MySQL</span>
-                            <span>JavaScript</span>
-                            <span>Bootstrap</span>
-                            <span>REST API</span>
-                            <span>JWT</span>
-                            <span>bcrypt</span>
-                            <span>Postman</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Web Design</span>
+                            <span>Page Navigation</span>
+                            <span>Visual Hierarchy</span>
                         </div>
                     </div>
                 </article>
-                <article class="project" data-category="DEV">
-                    <button aria-label="Enlarge Mental Health and Well-Being" class="visual" type="button">
-                        <img alt="Mental Health and Well-Being website" loading="lazy" src="assets/project-18.webp" />
+
+                <!-- Project 18: FED CA2 -->
+                <article class="project" data-category="FED">
+                    <button aria-label="Enlarge Mental Health Matters" class="visual" type="button">
+                        <img alt="Mental Health Matters website" loading="lazy" src="assets/project-18.png" />
                     </button>
 
                     <div class="copy">
@@ -456,28 +458,28 @@
                             Front-End Development · CA2
                         </div>
 
-                        <h3>Mental Health and Well-Being</h3>
+                        <h3>Mental Health Matters: Awareness Website</h3>
 
                         <details class="project-details">
                             <summary>Project Description</summary>
 
                             <p>
-                                A responsive educational website designed to
-                                raise awareness of mental health and well-being
-                                in Singapore. The website presents information
-                                about mental health challenges and encourages
-                                positive action through educational content.
+                                Mental Health Matters is a responsive educational
+                                website designed to promote mental health awareness
+                                and well-being among Singaporean youths.
                             </p>
 
                             <p>
-                                The project incorporates multiple web pages,
+                                The website incorporates multiple web pages,
                                 interactive image galleries, registration forms
-                                and JavaScript form validation.
+                                and JavaScript form validation. Colourful visual
+                                elements and structured navigation help create
+                                an engaging user experience.
                             </p>
 
                             <p>
-                                Through this project, I developed my skills
-                                in responsive web design, front-end programming,
+                                Through this project, I developed my skills in
+                                responsive web design, front-end programming,
                                 information organisation and interactive
                                 user experiences.
                             </p>
@@ -493,50 +495,69 @@
                         </div>
                     </div>
                 </article>
-                <article class="project" data-category="DEV">
-                    <button aria-label="Enlarge Sustainability Matters" class="visual" type="button">
-                        <img alt="Sustainability Matters website" loading="lazy" src="assets/project-19.webp" />
+
+                <!-- Project 19: BED CA1 & CA2 -->
+                <article class="project" data-category="BED">
+                    <button aria-label="Enlarge EcoCadet" class="visual" type="button">
+                        <img alt="EcoCadet web application" loading="lazy" src="assets/project-19.png" />
                     </button>
 
                     <div class="copy">
                         <span class="project-index">19 /</span>
 
                         <div class="eyebrow">
-                            Front-End Development · CA1
+                            Back-End Development · CA1 &amp; CA2
                         </div>
 
-                        <h3>Sustainability Matters: Zero-Waste Website</h3>
+                        <h3>EcoCadet: Gamified Sustainability Platform</h3>
 
                         <details class="project-details">
                             <summary>Project Description</summary>
 
                             <p>
-                                A multi-page educational website focused on
-                                environmental sustainability, zero-waste living
-                                and reducing single-use plastics.
+                                EcoCadet is a gamified web application designed
+                                to encourage sustainable and healthy habits
+                                through wellness challenges, reward points
+                                and virtual plant collection.
                             </p>
 
                             <p>
-                                The website explores sustainable practices,
-                                environmental challenges and personal
-                                aspirations towards a more sustainable future.
+                                In CA1, I developed a RESTful API using Node.js,
+                                Express.js and MySQL, implementing user management,
+                                challenge completion and plant progression systems
+                                through an MVC architecture.
                             </p>
 
                             <p>
-                                This project established my foundation in
-                                front-end web development through HTML,
-                                CSS, page navigation, visual hierarchy
-                                and structured content presentation.
+                                In CA2, I extended the project into a full-stack
+                                web application with interactive interfaces,
+                                authentication, user profiles and reward systems.
+                            </p>
+
+                            <p>
+                                This project strengthened my understanding of
+                                database management, API integration, full-stack
+                                development and web application security.
                             </p>
                         </details>
 
                         <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Web Design</span>
-                            <span>Page Navigation</span>
-                            <span>Visual Hierarchy</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>REST API</span>
+                            <span>MVC</span>
+                            <span>JWT</span>
+                            <span>bcrypt</span>
+                            <span>Postman</span>
                         </div>
+
+                        <a class="prototype" href="https://youtu.be/aJLxxR3k7a4" target="_blank"
+                            rel="noopener noreferrer">
+                            Watch Project Demo ↗
+                        </a>
                     </div>
                 </article>
             </div>
