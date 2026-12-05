@@ -56,3 +56,119 @@ function filterWork(key) {
 }
 filters.forEach(b => b.addEventListener('click', () => filterWork(b.dataset.filter)));
 filterWork('all');
+
+// =================================
+// Animated professional titles
+// =================================
+
+const animatedRole = document.querySelector('#animated-role');
+
+const roles = [
+  'Aspiring UI/UX Designer',
+  'Front-End Developer',
+  'Back-End Developer',
+  'Creative Thinker',
+  'Continuous Learner'
+];
+
+const reducedMotion = window.matchMedia(
+  '(prefers-reduced-motion: reduce)'
+);
+
+let roleIndex = 0;
+let charIndex = roles[0].length;
+let isDeleting = false;
+
+function typeRole() {
+  if (reducedMotion.matches) {
+    animatedRole.textContent = roles[0];
+    return;
+  }
+
+  const currentRole = roles[roleIndex];
+
+  animatedRole.textContent = currentRole.substring(
+    0, charIndex
+  );
+
+  let speed = isDeleting ? 45 : 85;
+
+  if (!isDeleting && charIndex === currentRole.length) {
+    isDeleting = true;
+    speed = 1800;
+  } else if (isDeleting && charIndex === 0) {
+    isDeleting = false;
+    roleIndex = (roleIndex + 1) % roles.length;
+    speed = 350;
+  } else {
+    charIndex += isDeleting ? -1 : 1;
+  }
+
+  setTimeout(typeRole, speed);
+}
+
+if (animatedRole) {
+  typeRole();
+}
+
+// =================================
+// 3D portrait tilt effect
+// =================================
+
+const portraitCard = document.querySelector('.portrait-wrap');
+
+const finePointer = window.matchMedia(
+  '(hover: hover) and (pointer: fine)'
+);
+
+if (portraitCard) {
+  portraitCard.addEventListener('mousemove', (event) => {
+    if (reducedMotion.matches || !finePointer.matches) {
+      return;
+    }
+
+    const rect = portraitCard.getBoundingClientRect();
+
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+
+    const rotateX = (0.5 - y / rect.height) * 16;
+    const rotateY = (x / rect.width - 0.5) * 16;
+
+    portraitCard.style.transform = `
+      perspective(1000px)
+      rotateX(${rotateX}deg)
+      rotateY(${rotateY}deg)
+      rotateZ(3deg)
+      scale(1.025)
+    `;
+  });
+
+  portraitCard.addEventListener('mouseleave', () => {
+    portraitCard.style.transform = '';
+  });
+}
+
+// =================================
+// Mouse-following background glow
+// =================================
+
+window.addEventListener('pointermove', (event) => {
+  if (
+    reducedMotion.matches ||
+    !finePointer.matches ||
+    event.pointerType === 'touch'
+  ) {
+    return;
+  }
+
+  document.documentElement.style.setProperty(
+    '--mouse-x',
+    `${event.clientX}px`
+  );
+
+  document.documentElement.style.setProperty(
+    '--mouse-y',
+    `${event.clientY}px`
+  );
+}, { passive: true });

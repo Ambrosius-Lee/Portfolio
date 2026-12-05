@@ -525,3 +525,173 @@ dialog button {
 .dark .project-details summary:hover {
   color: var(--accent);
 }
+/* =================================
+   ANIMATED PROFESSIONAL TITLES
+================================= */
+
+.role-wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  margin: 18px 0;
+  font-size: clamp(18px, 2.5vw, 28px);
+  font-weight: 650;
+  color: #65802e;
+}
+
+.dark .role-wrapper {
+  color: var(--accent);
+}
+
+.typing-cursor {
+  margin-left: 4px;
+  animation: cursorBlink 0.8s infinite;
+}
+
+@keyframes cursorBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+/* =================================
+   INTERACTIVE PORTRAIT
+================================= */
+
+.portrait-wrap {
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease-out,
+              box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.portrait-wrap:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.portrait-wrap:after {
+  transition: transform 0.5s ease;
+}
+
+.portrait-wrap:hover:after {
+  transform: rotate(90deg);
+}
+/* =================================
+   CURSOR BACKGROUND GLOW
+================================= */
+
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background: radial-gradient(
+    450px circle at
+    var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(150, 190, 70, 0.08),
+    transparent 75%
+  );
+}
+
+.dark .cursor-glow {
+  background: radial-gradient(
+    450px circle at
+    var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(215, 247, 123, 0.07),
+    transparent 75%
+  );
+}
+
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+/* =================================
+   HERO ACTION BUTTONS
+================================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.resume-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: background 0.25s,
+              color 0.25s,
+              transform 0.25s;
+}
+
+.resume-button:hover {
+  background: var(--accent);
+  color: #202521;
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+/* =================================
+   EFFECTS ACCESSIBILITY
+================================= */
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-glow {
+    display: none;
+  }
+
+  .portrait-wrap {
+    will-change: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .role-wrapper {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-glow,
+  .typing-cursor {
+    display: none;
+  }
+
+  .portrait-wrap {
+    transform: rotate(3deg) !important;
+    will-change: auto;
+  }
+}
+
+/* Prevent layout shifts during typing animation */
+
+@media (max-width: 800px) {
+  .role-wrapper {
+    min-height: 64px;
+  }
+}
+
+/* Improve dark mode navigation visibility */
+
+.dark nav a:hover,
+.dark nav a.active {
+  color: var(--accent);
+}
