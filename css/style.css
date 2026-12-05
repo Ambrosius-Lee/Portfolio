@@ -1191,3 +1191,135 @@ dialog img {
     height: auto;
     object-fit: contain;
 }
+
+
+/* =================================
+   ABOUT ME — PERSONAL PORTRAIT
+================================= */
+
+#about {
+  grid-template-columns: minmax(0, 1fr)
+                         minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(32px, 5vw, 100px);
+}
+
+.about-heading {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-portrait-wrap {
+  position: relative;
+  width: 75%;
+  max-width: 480px;
+  margin: 24px 0 20px 10px;
+  padding: clamp(12px, 1.2vw, 24px);
+  background: var(--accent);
+  border-radius: 26px;
+  transform: rotate(-3deg);
+  transition: transform .3s ease,
+              box-shadow .3s ease;
+}
+
+.about-portrait-wrap:hover {
+  transform: rotate(0deg) translateY(-5px);
+  box-shadow: 0 20px 50px #0003;
+}
+
+.about-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 65%;
+  border-radius: 16px;
+  filter: saturate(.85);
+  transition: filter .3s ease;
+}
+
+.about-portrait-wrap:hover .about-portrait {
+  filter: saturate(1);
+}
+
+/* Decorative star */
+
+.about-portrait-wrap::after {
+  content: "✳";
+  position: absolute;
+  bottom: -22px;
+  right: -20px;
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+  color: var(--ink);
+  transition: transform .5s ease;
+}
+
+.about-portrait-wrap:hover::after {
+  transform: rotate(90deg);
+}
+
+.dark .about-portrait-wrap::after {
+  color: var(--accent);
+}
+
+/* Photo caption */
+
+.about-portrait-caption {
+  padding-top: 14px;
+  color: #202521;
+  font: 600 11px/1.5 ui-monospace, monospace;
+  letter-spacing: .06em;
+}
+
+/* About text */
+
+.about-copy {
+  min-width: 0;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 900px) {
+  #about {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-portrait-wrap {
+    width: 65%;
+    max-width: 340px;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-portrait-wrap {
+    width: 80%;
+    max-width: 280px;
+  }
+
+  .about-portrait-caption {
+    font-size: 10px;
+  }
+
+  #about {
+    gap: 24px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-portrait-wrap:hover {
+    transform: rotate(-3deg);
+  }
+
+  .about-portrait-wrap,
+  .about-portrait-wrap::after,
+  .about-portrait {
+    transition: none;
+  }
+}
